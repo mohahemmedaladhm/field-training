@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الدورات | منصة مسار</title>
+  <meta name="description" content="تصفح الدورات التدريبية وفلترها حسب المجال والمستوى.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="">
+  <a class="skip" href="#main">تخطَّ إلى المحتوى</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo"><span class="logo-box" aria-hidden="true">م</span> منصة مسار</a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="القائمة" aria-expanded="false" aria-controls="nav">☰</button>
+      <nav class="nav" id="nav" aria-label="القائمة الرئيسية">
+        <div class="nav-links"><a href="index.html">الرئيسية</a><a href="courses.html" aria-current="page">الدورات</a><a href="trainers.html">المدربون</a></div>
+        <div class="auth-box" id="auth-box"></div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head"><div class="container"><h1>كل الدورات</h1><p>اختر المجال والمستوى المناسب لك.</p></div></section>
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar">
+          <label class="grow"><span class="sr">بحث</span><input type="search" id="q" placeholder="ابحث عن دورة أو مدرب..."></label>
+          <label><span class="sr">المستوى</span><select id="level"><option value="">كل المستويات</option></select></label>
+          <label><span class="sr">الترتيب</span><select id="sort"><option value="default">الافتراضي</option><option value="rating">الأعلى تقييماً</option><option value="low">السعر: الأقل</option><option value="students">الأكثر تسجيلاً</option></select></label>
+        </div>
+        <div class="pills" id="cat-pills" role="tablist" aria-label="المجالات"></div>
+        <p class="count" id="count" aria-live="polite"></p>
+        <div class="rows" id="rows"></div>
+        <div class="empty" id="empty" hidden><p>لا توجد دورات مطابقة.</p><button class="btn btn-purple" id="reset">إعادة ضبط</button></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div><strong class="f-logo">منصة مسار</strong><p>تعلّم مهارات مطلوبة مع مدربين من أرض الواقع.</p></div>
+      <ul class="f-links"><li><a href="courses.html">الدورات</a></li><li><a href="trainers.html">المدربون</a></li><li><a href="login.html">دخول</a></li><li><a href="register.html">حساب جديد</a></li></ul>
+      <p class="f-copy">© 2026 منصة مسار</p>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/courses.js"></script>
+</body>
+</html>

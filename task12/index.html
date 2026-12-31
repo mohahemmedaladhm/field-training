@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الصفحة الرئيسية | مكتبة سطور</title>
+  <meta name="description" content="مكتبة إلكترونية لبيع الكتب في البرمجة وتطوير الذات والروايات والتاريخ والعلوم والأعمال.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">تخطَّ إلى المحتوى</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo"><svg viewBox="0 0 32 32" aria-hidden="true" width="34" height="34"><rect width="32" height="32" rx="8" fill="#6a1b3a"/><path d="M16 9.5c-2.2-1.6-5-2.1-8-1.8v14c3-.3 5.8.2 8 1.8 2.2-1.6 5-2.1 8-1.8v-14c-3-.3-5.8.2-8 1.8z" fill="#f4d58d"/><path d="M16 9.5v14" stroke="#6a1b3a" stroke-width="1.6"/></svg> مكتبة سطور</a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="القائمة" aria-expanded="false" aria-controls="nav">☰</button>
+      <nav class="nav" id="nav" aria-label="القائمة الرئيسية">
+        <a href="index.html" aria-current="page">الرئيسية</a><a href="books.html">الكتب</a><a href="index.html#categories">المجالات</a>
+        <a href="cart.html" class="cart-link">السلة <span class="cart-count" id="cart-count">0</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>اقرأ أكثر، وتعلّم أكثر</h1>
+          <p>كتب مختارة في 6 مجالات بأسعار مناسبة. ابحث عن كتابك أو تصفّح حسب المجال.</p>
+          <form class="search" action="books.html" method="get" role="search">
+            <label for="h-q" class="sr">ابحث عن كتاب</label>
+            <input type="search" id="h-q" name="q" placeholder="ابحث باسم الكتاب أو المؤلف...">
+            <button class="btn btn-gold" type="submit">بحث</button>
+          </form>
+          <p class="hero-note">مثال: «العادات» أو «Clean» أو «هوكينغ»</p>
+        </div>
+        <div class="hero-covers" id="hero-covers" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <section class="section" id="categories">
+      <div class="container">
+        <div class="section-head"><h2>تصفّح حسب المجال</h2></div>
+        <div class="cats" id="cats"></div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head"><h2>الأكثر مبيعاً</h2><a href="books.html" class="more">عرض كل الكتب ←</a></div>
+        <div class="books" id="best"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head"><h2>عروض وخصومات</h2><a href="books.html?sale=1" class="more">كل العروض ←</a></div>
+        <div class="books" id="sale"></div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="perks">
+          <div><h3>شحن مجاني</h3><p>للطلبات التي تبلغ 50 دولاراً أو أكثر.</p></div>
+          <div><h3>كتب أصلية</h3><p>نسخ أصلية من دور النشر المعروفة.</p></div>
+          <div><h3>دفع عند الاستلام</h3><p>ادفع عندما يصلك الطلب.</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><a href="index.html" class="logo">مكتبة سطور</a><p>كتب مختارة في البرمجة والتاريخ والعلوم والأدب، مع شحن لجميع المدن.</p></div>
+      <div><h3>روابط</h3><ul><li><a href="books.html">كل الكتب</a></li><li><a href="cart.html">سلة المشتريات</a></li><li><a href="index.html#categories">المجالات</a></li></ul></div>
+      <div><h3>تواصل</h3><p>الهاتف: <a href="tel:+970590000000" dir="ltr">+970 59 000 0000</a></p><p>info@suttoor.example</p><p>الشحن مجاني للطلبات من $50</p></div>
+    </div>
+    <p class="copy">© 2026 مكتبة سطور. جميع الحقوق محفوظة.</p>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

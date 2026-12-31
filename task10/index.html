@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الصفحة الرئيسية | رحلات الأفق</title>
+  <meta name="description" content="رحلات سياحية إلى تركيا ومصر والأردن والإمارات وماليزيا والمالديف بأسعار مناسبة وبرامج مدروسة.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">تخطَّ إلى المحتوى</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo"><span class="logo-mark" aria-hidden="true">✈</span> رحلات الأفق</a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="القائمة" aria-expanded="false" aria-controls="nav">☰</button>
+      <nav class="nav" id="nav" aria-label="القائمة الرئيسية">
+        <a href="index.html" aria-current="page">الرئيسية</a><a href="trips.html">الرحلات</a><a href="trips.html?offers=1">العروض</a><a href="contact.html">تواصل معنا</a>
+        <a href="booking.html" class="btn btn-primary">احجز رحلتك</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <img class="hero-bg" src="images/maldives.jpg" alt="">
+      <div class="container hero-inner">
+        <h1>سافر بدون تعب، ونحن نرتّب كل شيء</h1>
+        <p>رحلات منظمة إلى أجمل الوجهات، بأسعار واضحة وبرامج يومية مفصلة.</p>
+        <form class="search" action="trips.html" method="get" role="search">
+          <label>الوجهة<input type="text" name="q" placeholder="مثال: إسطنبول"></label>
+          <label>نوع الرحلة<select name="cat" id="home-cat"><option value="">كل الأنواع</option></select></label>
+          <button class="btn btn-primary" type="submit">ابحث عن رحلة</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="stats">
+      <div class="container stats-grid">
+        <div><strong>8</strong><span>وجهات سياحية</span></div>
+        <div><strong>+5,000</strong><span>مسافر سعيد</span></div>
+        <div><strong>4.8 ★</strong><span>متوسط التقييم</span></div>
+        <div><strong>12 سنة</strong><span>من الخبرة</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="popular">
+      <div class="container">
+        <div class="section-head"><h2>الرحلات الأكثر طلباً</h2><a href="trips.html" class="more">عرض كل الرحلات ←</a></div>
+        <div class="cards" id="popular-grid"></div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="offers">
+      <div class="container">
+        <div class="section-head"><h2>عروض لفترة محدودة</h2><a href="trips.html?offers=1" class="more">كل العروض ←</a></div>
+        <div class="cards" id="offers-grid"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head"><h2>لماذا رحلات الأفق؟</h2></div>
+        <div class="features">
+          <div class="feature"><h3>أسعار واضحة</h3><p>كل ما يشمله السعر مكتوب بالتفصيل، بدون رسوم مخفية.</p></div>
+          <div class="feature"><h3>برامج مدروسة</h3><p>جدول يومي لكل رحلة مع أوقات حرة للراحة والتسوق.</p></div>
+          <div class="feature"><h3>مرافقة عربية</h3><p>مرشدون ناطقون بالعربية في معظم الوجهات.</p></div>
+          <div class="feature"><h3>دعم قبل الرحلة وبعدها</h3><p>نجيب على أسئلتك عبر الهاتف وواتساب طوال فترة الرحلة.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head"><h2>آراء المسافرين</h2></div>
+        <div class="reviews">
+          <blockquote><p>تنظيم ممتاز وكل شيء كان كما هو مكتوب في البرنامج. المرشد كان متعاوناً جداً.</p><cite>سمير، رحلة إسطنبول</cite></blockquote>
+          <blockquote><p>قضينا شهر العسل في المالديف بدون أي قلق. الاستقبال والحجوزات كانت مرتبة.</p><cite>رنا وأحمد، المالديف</cite></blockquote>
+          <blockquote><p>سافرنا كعائلة إلى دبي وكان البرنامج مناسباً للأطفال. أنصح بهم.</p><cite>أم يوسف، دبي</cite></blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="container cta-inner">
+        <h2>جاهز لرحلتك القادمة؟</h2>
+        <p>أرسل طلب الحجز الآن وسنتواصل معك خلال يوم عمل واحد.</p>
+        <a href="booking.html" class="btn btn-primary btn-lg">احجز رحلتك</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="logo">رحلات الأفق</a>
+        <p>مكتب سياحة وسفر. نخطط رحلتك من الحجز حتى العودة.</p>
+      </div>
+      <div>
+        <h3>روابط سريعة</h3>
+        <ul><li><a href="trips.html">جميع الرحلات</a></li><li><a href="trips.html?offers=1">العروض</a></li><li><a href="booking.html">طلب حجز</a></li><li><a href="contact.html">تواصل معنا</a></li></ul>
+      </div>
+      <div>
+        <h3>تواصل</h3>
+        <p>الهاتف: <a href="tel:+970590000000" dir="ltr">+970 59 000 0000</a></p>
+        <p>السبت – الخميس: 9:00 – 17:00</p>
+        <p>info@horizon-trips.example</p>
+      </div>
+    </div>
+    <p class="copy">© 2026 رحلات الأفق. جميع الحقوق محفوظة.</p>
+  </footer>
+
+  <a class="wa-float" id="wa-float" href="#" target="_blank" rel="noopener" aria-label="تواصل عبر واتساب">واتساب</a>
+
+  <script src="js/data.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

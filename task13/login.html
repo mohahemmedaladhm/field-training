@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تسجيل الدخول | منصة مسار</title>
+  <meta name="description" content="سجّل دخولك لمتابعة دوراتك.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="auth-page">
+  <a class="skip" href="#main">تخطَّ إلى المحتوى</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo"><span class="logo-box" aria-hidden="true">م</span> منصة مسار</a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="القائمة" aria-expanded="false" aria-controls="nav">☰</button>
+      <nav class="nav" id="nav" aria-label="القائمة الرئيسية">
+        <div class="nav-links"><a href="index.html">الرئيسية</a><a href="courses.html">الدورات</a><a href="trainers.html">المدربون</a></div>
+        <div class="auth-box" id="auth-box"></div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="auth-split">
+      <div class="auth-art">
+        <h1>أهلاً بعودتك</h1>
+        <p>أكمل من حيث توقفت، ودوراتك وتقدّمك بانتظارك.</p>
+        <ul><li>تابع نسبة إنجازك في كل دورة</li><li>سجّل في دورات جديدة بضغطة</li><li>ملفك الشخصي في مكان واحد</li></ul>
+      </div>
+      <div class="auth-panel">
+        <form class="auth-form" id="login-form" novalidate>
+          <h2>تسجيل الدخول</h2>
+          <p class="form-error" id="form-error" role="alert"></p>
+          <div class="field"><label for="email">البريد الإلكتروني</label><input id="email" name="email" type="email" dir="ltr" autocomplete="email"><small class="err" data-for="email"></small></div>
+          <div class="field"><label for="password">كلمة المرور</label>
+            <div class="pw"><input id="password" name="password" type="password" dir="ltr" autocomplete="current-password"><button type="button" class="pw-toggle" data-target="password" aria-label="إظهار كلمة المرور">إظهار</button></div>
+            <small class="err" data-for="password"></small></div>
+          <button class="btn btn-purple btn-lg btn-block" type="submit">دخول</button>
+          <p class="alt">ليس لديك حساب؟ <a href="register.html" id="to-register">أنشئ حساباً</a></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div><strong class="f-logo">منصة مسار</strong><p>تعلّم مهارات مطلوبة مع مدربين من أرض الواقع.</p></div>
+      <ul class="f-links"><li><a href="courses.html">الدورات</a></li><li><a href="trainers.html">المدربون</a></li><li><a href="login.html">دخول</a></li><li><a href="register.html">حساب جديد</a></li></ul>
+      <p class="f-copy">© 2026 منصة مسار</p>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/login.js"></script>
+</body>
+</html>

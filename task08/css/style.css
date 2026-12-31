@@ -1,0 +1,134 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 76px; }
+body {
+  font-family: "Almarai", "Segoe UI", Tahoma, sans-serif;
+  font-size: 16px; line-height: 1.8; color: #15283b; background: #fff;
+}
+a { color: inherit; text-decoration: none; }
+ul, ol { list-style: none; }
+h1, h2, h3 { line-height: 1.35; font-weight: 800; }
+.container { width: min(1120px, 100% - 40px); margin-inline: auto; }
+:focus-visible { outline: 3px solid #f26b4f; outline-offset: 2px; }
+[hidden] { display: none !important; }
+
+/* أزرار */
+.btn {
+  display: inline-block; font-family: inherit; font-size: 16px; font-weight: 700;
+  padding: 11px 26px; border-radius: 8px; border: 2px solid transparent;
+  cursor: pointer; text-align: center; transition: background .2s, color .2s;
+}
+.btn-accent { background: #f26b4f; color: #fff; }
+.btn-accent:hover { background: #dc573b; }
+.btn-outline { border-color: #1456a0; color: #1456a0; background: #fff; }
+.btn-outline:hover { background: #1456a0; color: #fff; }
+.btn-block { width: 100%; font-size: 18px; padding: 13px; }
+
+/* الترويسة */
+.site-header { position: sticky; top: 0; z-index: 50; background: #fff; border-bottom: 1px solid #dde7f0; }
+.header-inner { display: flex; align-items: center; justify-content: space-between; min-height: 68px; }
+.logo { display: flex; align-items: center; gap: 10px; font-size: 21px; font-weight: 800; color: #1456a0; }
+.logo-mark { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 8px; background: #1456a0; color: #fff; font-size: 24px; line-height: 1; }
+.nav { display: flex; align-items: center; gap: 28px; font-weight: 700; }
+.nav a:not(.btn):hover { color: #1456a0; }
+.nav .btn { padding: 8px 20px; }
+.nav-toggle { display: none; background: none; border: 0; font-size: 26px; cursor: pointer; color: #1456a0; padding: 4px 8px; }
+
+/* الرئيسية */
+.hero { background: #eaf3fb; padding: 64px 0; }
+.hero-inner { display: grid; grid-template-columns: 1.3fr 1fr; gap: 48px; align-items: center; }
+.hero h1 { font-size: clamp(30px, 4.4vw, 48px); color: #0d3b6e; margin-bottom: 14px; }
+.hero p { font-size: 18px; max-width: 30em; margin-bottom: 26px; color: #3b5068; }
+.hero-facts { display: grid; gap: 12px; }
+.hero-facts li { display: flex; align-items: baseline; gap: 16px; background: #fff; border-radius: 10px; padding: 14px 20px; border-right: 6px solid #1456a0; }
+.hero-facts strong { font-size: 26px; color: #1456a0; min-width: 120px; }
+.hero-facts span { color: #5a6d82; }
+
+/* الأقسام */
+.section { padding: 72px 0; }
+.section-alt { background: #f5f9fd; }
+.section-head { margin-bottom: 32px; }
+.section-head h2, .booking-intro h2 { font-size: 34px; color: #0d3b6e; }
+.section-head p { color: #5a6d82; }
+
+.services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.service { background: #fff; border: 1px solid #dde7f0; border-top: 5px solid #1456a0; border-radius: 10px; padding: 22px; display: flex; flex-direction: column; gap: 8px; }
+.service h3 { font-size: 20px; color: #0d3b6e; }
+.service p { color: #4a5e74; flex: 1; }
+.service-meta { display: flex; justify-content: space-between; align-items: baseline; padding-top: 10px; border-top: 1px dashed #c9d8e6; }
+.service-meta strong { font-size: 20px; color: #1456a0; }
+.service-meta span { color: #5a6d82; font-size: 14px; }
+
+.doctors-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.doctor { background: #fff; border: 1px solid #dde7f0; border-radius: 10px; padding: 24px 18px; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.avatar { width: 110px; height: 110px; border-radius: 50%; object-fit: cover; object-position: center top; border: 4px solid #eaf3fb; box-shadow: 0 0 0 2px #1456a0; margin-bottom: 8px; background: #fff; }
+.doctor h3 { font-size: 19px; color: #0d3b6e; }
+.doctor .title { color: #4a5e74; font-size: 15px; }
+.doctor-info { font-size: 14px; color: #5a6d82; flex: 1; margin-bottom: 10px; }
+.doctor .btn { width: 100%; padding: 8px 10px; font-size: 15px; }
+
+/* الحجز */
+.booking-wrap { display: grid; grid-template-columns: 1fr 1.5fr; gap: 56px; align-items: start; }
+.booking-intro p { color: #4a5e74; margin: 8px 0 18px; }
+.steps { counter-reset: s; display: grid; gap: 10px; margin-bottom: 22px; }
+.steps li { counter-increment: s; display: flex; gap: 12px; align-items: baseline; }
+.steps li::before { content: counter(s); flex: none; width: 28px; height: 28px; border-radius: 50%; background: #1456a0; color: #fff; display: grid; place-items: center; font-weight: 800; font-size: 14px; }
+.note { background: #fff4f1; border-right: 4px solid #f26b4f; padding: 10px 14px; border-radius: 6px; font-size: 15px; }
+.note a { font-weight: 800; color: #c4452b; }
+
+.form, .confirm { background: #f5f9fd; border: 1px solid #dde7f0; border-radius: 14px; padding: 28px; display: grid; gap: 22px; }
+fieldset { border: 0; display: grid; gap: 14px; }
+legend { font-size: 20px; font-weight: 800; color: #0d3b6e; margin-bottom: 6px; padding: 0; }
+.row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.field { display: grid; gap: 4px; align-content: start; }
+.field label, .label { font-weight: 700; font-size: 15px; }
+input, select, textarea {
+  font-family: inherit; font-size: 16px; width: 100%;
+  padding: 10px 12px; border: 2px solid #c5d5e4; border-radius: 8px; background: #fff; color: #15283b;
+}
+input[type="radio"] { width: auto; }
+input:focus, select:focus, textarea:focus { border-color: #1456a0; outline: none; }
+input.invalid, select.invalid, textarea.invalid { border-color: #c62828; }
+select:disabled { background: #eef2f6; color: #7a8a9a; }
+.radios { display: flex; gap: 24px; padding: 6px 0; }
+.radios label { display: flex; align-items: center; gap: 8px; font-weight: 400; cursor: pointer; }
+.err { color: #c62828; font-size: 14px; min-height: 0; }
+.hint { color: #5a6d82; font-size: 13px; }
+
+.confirm h3 { font-size: 26px; color: #1a7f4b; }
+.confirm dl { display: grid; grid-template-columns: auto 1fr; gap: 8px 18px; background: #fff; border-radius: 10px; padding: 18px; }
+.confirm dt { font-weight: 800; color: #0d3b6e; }
+.confirm dd { margin: 0; }
+.confirm:focus { outline: none; }
+.confirm .btn { justify-self: start; }
+
+/* التذييل */
+.site-footer { background: #0d3b6e; color: #d6e4f2; padding: 32px 0; font-size: 15px; }
+.site-footer strong { color: #fff; font-size: 18px; }
+.footer-inner { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 24px; }
+.footer-inner a { border-bottom: 1px solid #f26b4f; }
+
+/* التجاوب */
+@media (max-width: 1000px) {
+  .doctors-grid { grid-template-columns: repeat(2, 1fr); }
+  .services-grid { grid-template-columns: repeat(2, 1fr); }
+  .booking-wrap { grid-template-columns: 1fr; gap: 32px; }
+}
+@media (max-width: 760px) {
+  .nav-toggle { display: block; }
+  .nav { display: none; position: absolute; top: 68px; right: 0; left: 0; flex-direction: column; align-items: stretch; gap: 0; background: #fff; border-bottom: 1px solid #dde7f0; padding: 8px 20px 18px; }
+  .nav.open { display: flex; }
+  .nav a:not(.btn) { padding: 12px 0; border-bottom: 1px solid #eef2f6; }
+  .nav .btn { margin-top: 12px; }
+  .hero { padding: 40px 0; }
+  .hero-inner { grid-template-columns: 1fr; gap: 28px; }
+  .section { padding: 48px 0; }
+  .services-grid, .doctors-grid { grid-template-columns: 1fr; }
+  .row { grid-template-columns: 1fr; }
+  .form, .confirm { padding: 20px 16px; }
+  .confirm dl { grid-template-columns: 1fr; gap: 2px; }
+  .confirm dd { margin-bottom: 8px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition: none !important; }
+}

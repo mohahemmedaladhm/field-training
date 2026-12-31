@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>المنيو | مطعم وكافيه روقان</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- رأس الصفحة -->
+  <header class="top">
+    <h1> مطعم وكافيه روقان</h1>
+    <p>قائمة الطعام</p>
+    <input type="search" id="search" placeholder="ابحث عن صنف...">
+  </header>
+
+  <!-- شريط الأقسام -->
+  <nav class="tabs" id="tabs">
+    <a href="#hot">مشروبات ساخنة</a>
+    <a href="#cold">مشروبات باردة</a>
+    <a href="#meals">الوجبات</a>
+    <a href="#desserts">الحلويات</a>
+  </nav>
+
+  <!-- المنيو -->
+  <main>
+
+  <section class="cat" id="hot" data-icon="☕">
+    <h2>مشروبات ساخنة</h2>
+
+    <div class="item">
+      <div class="pic"><img src="images/turkish-coffee.jpg" alt="قهوة تركية"></div>
+      <div class="info">
+        <h3>قهوة تركية</h3>
+        <p>محوّجة على الطريقة التقليدية</p>
+        <span class="price">8 ₪</span>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="pic"><img src="images/cappuccino.jpg" alt="كابتشينو"></div>
+      <div class="info">
+        <h3>كابتشينو</h3>
+        <p>إسبريسو مع حليب مبخّر</p>
+        <span class="price">14 ₪</span>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="pic"><img src="images/latte.jpg" alt="لاتيه"></div>
+      <div class="info">
+        <h3>لاتيه</h3>
+        <p>إسبريسو مع كمية أكبر من الحليب</p>
+        <span class="price">15 ₪</span>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="pic"><img src="images/tea.jpg" alt="شاي بالنعنع"></div>
+      <div class="info">
+        <h3>شاي بالنعنع</h3>
+        <span class="price">6 ₪</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="cat" id="cold" data-icon="🥤">
+    <h2>مشروبات باردة</h2>
+
+    <div class="item">
+      <div class="pic"><img src="images/orange-juice.jpg" alt="عصير برتقال طازج"></div>
+      <div class="info">
+        <h3>عصير برتقال طازج</h3>
+        <p>بدون سكر مضاف</p>
+        <span class="price">12 ₪</span>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="pic"><img src="images/lemonade.jpg" alt="ليموناضة بالنعنع"></div>
+      <div class="info">
+        <h3>ليموناضة بالنعنع</h3>
+        <span class="price">12 ₪</span>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="pic"><img src="images/iced-coffee.jpg" alt="آيس كوفي"></div>
+      <div class="info">
+        <h3>آيس كوفي</h3>
+        <p>قهوة مثلجة مع حليب</p>
+        <span class="price">16 ₪</span>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="pic"><img src="images/mojito.jpg" alt="موهيتو"></div>
+      <div class="info">
+        <h3>موهيتو</h3>
+        <p>نعنع وليمون وصودا</p>
+        <span class="price">15 ₪</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="cat" id="meals" data-icon="🍔">
+    <h2>الوجبات</h2>
+
+    <div class="item">
+      <div class="pic"><img src="images/shawarma.jpg" alt="شاورما دجاج"></div>
+      <div class="info">
+        <h3>شاورما دجاج</h3>
+        <p>مع ثوم ومخلل وبطاطا</p>
+        <span class="price">22 ₪</span>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="pic"><img src="images/burger.jpg" alt="برغر لحم"></div>
+      <div class="info">
+        <h3>برغر لحم</h3>
+        <p>جبنة، خس، بندورة وصوص خاص</p>
+        <span class="price">32 ₪</span>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="pic"><img src="images/caesar.jpg" alt="سلطة سيزر"></div>
+      <div class="info">
+        <h3>سلطة سيزر</h3>
+        <p>دجاج مشوي وخبز محمص</p>
+        <span class="price">28 ₪</span>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="pic"><img src="images/pasta.jpg" alt="مكرونة بالكريمة"></div>
+      <div class="info">
+        <h3>مكرونة بالكريمة</h3>
+        <p>دجاج وفطر</p>
+        <span class="price">30 ₪</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="cat" id="desserts" data-icon="🍰">
+    <h2>الحلويات</h2>
+
+    <div class="item">
+      <div class="pic"><img src="images/kunafa.jpg" alt="كنافة نابلسية"></div>
+      <div class="info">
+        <h3>كنافة نابلسية</h3>
+        <p>جبنة ناعمة وقطر</p>
+        <span class="price">18 ₪</span>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="pic"><img src="images/cheesecake.jpg" alt="تشيز كيك"></div>
+      <div class="info">
+        <h3>تشيز كيك</h3>
+        <p>بصوص التوت</p>
+        <span class="price">20 ₪</span>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="pic"><img src="images/brownie.jpg" alt="براوني"></div>
+      <div class="info">
+        <h3>براوني</h3>
+        <p>شوكولاتة مع آيس كريم</p>
+        <span class="price">19 ₪</span>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="pic"><img src="images/baklava.jpg" alt="بقلاوة"></div>
+      <div class="info">
+        <h3>بقلاوة</h3>
+        <p>مكسرات وقطر</p>
+        <span class="price">16 ₪</span>
+      </div>
+    </div>
+  </section>
+
+    <p id="noResult" hidden>غير موجود</p>
+  </main>
+
+  <footer>
+    <p>الأسعار بالشيكل ₪</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

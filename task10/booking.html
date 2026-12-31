@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>طلب حجز | رحلات الأفق</title>
+  <meta name="description" content="أرسل طلب حجز رحلتك وسنتواصل معك لتأكيده.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">تخطَّ إلى المحتوى</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo"><span class="logo-mark" aria-hidden="true">✈</span> رحلات الأفق</a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="القائمة" aria-expanded="false" aria-controls="nav">☰</button>
+      <nav class="nav" id="nav" aria-label="القائمة الرئيسية">
+        <a href="index.html">الرئيسية</a><a href="trips.html">الرحلات</a><a href="trips.html?offers=1">العروض</a><a href="contact.html">تواصل معنا</a>
+        <a href="booking.html" class="btn btn-primary">احجز رحلتك</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="container">
+        <nav class="crumbs" aria-label="مسار التنقل"><a href="index.html">الرئيسية</a> / <span>طلب حجز</span></nav>
+        <h1>طلب حجز رحلة</h1>
+        <p>هذا طلب مبدئي، لا يتم أي دفع الآن. سنتصل بك لتأكيد الحجز.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container booking-grid">
+        <form class="form" id="booking-form" novalidate>
+          <fieldset>
+            <legend>1. الرحلة</legend>
+            <div class="row">
+              <div class="field"><label for="b-trip">الرحلة *</label><select id="b-trip" name="trip"></select><small class="err" data-for="trip"></small></div>
+              <div class="field"><label for="b-date">موعد السفر *</label><select id="b-date" name="date"></select><small class="err" data-for="date"></small></div>
+            </div>
+            <div class="row">
+              <div class="field"><label for="b-adults">عدد البالغين *</label><input id="b-adults" name="adults" type="number" min="1" max="10" value="2"><small class="err" data-for="adults"></small></div>
+              <div class="field"><label for="b-children">عدد الأطفال (2–11 سنة)</label><input id="b-children" name="children" type="number" min="0" max="10" value="0"><small class="err" data-for="children"></small></div>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>2. بيانات المسافر</legend>
+            <div class="field"><label for="b-name">الاسم الكامل (كما في جواز السفر) *</label><input id="b-name" name="name" type="text" autocomplete="name"><small class="err" data-for="name"></small></div>
+            <div class="row">
+              <div class="field"><label for="b-phone">رقم الجوال *</label><input id="b-phone" name="phone" type="tel" dir="ltr" placeholder="+970 59 123 4567" autocomplete="tel"><small class="err" data-for="phone"></small></div>
+              <div class="field"><label for="b-email">البريد الإلكتروني *</label><input id="b-email" name="email" type="email" dir="ltr" autocomplete="email"><small class="err" data-for="email"></small></div>
+            </div>
+            <div class="field"><label for="b-notes">ملاحظات (اختياري)</label><textarea id="b-notes" name="notes" rows="3" placeholder="طلبات خاصة، غرف متجاورة، احتياجات غذائية..."></textarea></div>
+          </fieldset>
+          <label class="agree"><input type="checkbox" name="agree"> أوافق على أن هذا طلب مبدئي وأن الحجز لا يتأكد إلا بعد تواصل المكتب. *</label>
+          <small class="err" data-for="agree"></small>
+          <button type="submit" class="btn btn-primary btn-lg btn-block">إرسال طلب الحجز</button>
+        </form>
+
+        <aside class="summary" id="summary" aria-live="polite">
+          <h2>ملخص الطلب</h2>
+          <div id="summary-body"></div>
+        </aside>
+
+        <div class="confirm" id="confirm" hidden tabindex="-1">
+          <h2>تم استلام طلب الحجز</h2>
+          <p>رقم الطلب: <strong id="c-ref" dir="ltr"></strong></p>
+          <dl id="c-details"></dl>
+          <p class="note">سنتواصل معك على الرقم المسجل خلال يوم عمل واحد لتأكيد الحجز وطريقة الدفع.</p>
+          <div class="confirm-actions">
+            <a class="btn btn-wa" id="c-wa" href="#" target="_blank" rel="noopener">إرسال الطلب عبر واتساب</a>
+            <button class="btn btn-outline" id="c-print" type="button">طباعة</button>
+            <a class="btn btn-ghost" href="trips.html">العودة للرحلات</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="logo">رحلات الأفق</a>
+        <p>مكتب سياحة وسفر. نخطط رحلتك من الحجز حتى العودة.</p>
+      </div>
+      <div>
+        <h3>روابط سريعة</h3>
+        <ul><li><a href="trips.html">جميع الرحلات</a></li><li><a href="trips.html?offers=1">العروض</a></li><li><a href="booking.html">طلب حجز</a></li><li><a href="contact.html">تواصل معنا</a></li></ul>
+      </div>
+      <div>
+        <h3>تواصل</h3>
+        <p>الهاتف: <a href="tel:+970590000000" dir="ltr">+970 59 000 0000</a></p>
+        <p>السبت – الخميس: 9:00 – 17:00</p>
+        <p>info@horizon-trips.example</p>
+      </div>
+    </div>
+    <p class="copy">© 2026 رحلات الأفق. جميع الحقوق محفوظة.</p>
+  </footer>
+
+  <a class="wa-float" id="wa-float" href="#" target="_blank" rel="noopener" aria-label="تواصل عبر واتساب">واتساب</a>
+
+  <script src="js/data.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/booking.js"></script>
+</body>
+</html>

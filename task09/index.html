@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>لوحة التحكم | متجر نبض</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">نبض <small>لوحة التحكم</small></div>
+    <nav class="side-nav" aria-label="التنقل">
+      <button class="nav-item active" data-view="overview">الإحصائيات</button>
+      <button class="nav-item" data-view="products">المنتجات</button>
+    </nav>
+    <button class="reset-btn" id="reset-data">إعادة البيانات التجريبية</button>
+  </aside>
+  <div class="backdrop" id="backdrop" hidden></div>
+
+  <div class="main">
+    <header class="topbar">
+      <button class="menu-btn" id="menu-btn" aria-label="فتح القائمة">☰</button>
+      <h1 id="page-title">الإحصائيات</h1>
+      <div class="user"><span class="user-avatar" aria-hidden="true">م</span> المدير</div>
+    </header>
+
+    <!-- ===== الإحصائيات ===== -->
+    <section class="view" id="view-overview">
+      <div class="stats" id="stats"></div>
+
+      <div class="panels">
+        <div class="panel">
+          <h2>المبيعات الشهرية (₪)</h2>
+          <div class="bar-chart" id="sales-chart"></div>
+        </div>
+        <div class="panel">
+          <h2>المنتجات حسب التصنيف</h2>
+          <div class="hbars" id="cat-chart"></div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h2>أحدث الطلبات</h2>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>رقم الطلب</th><th>العميل</th><th>التاريخ</th><th>المبلغ</th><th>الحالة</th></tr></thead>
+            <tbody id="orders-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== المنتجات ===== -->
+    <section class="view" id="view-products" hidden>
+      <div class="toolbar">
+        <input type="search" id="p-search" placeholder="ابحث باسم المنتج" aria-label="بحث">
+        <select id="p-category" aria-label="التصنيف"></select>
+        <select id="p-status" aria-label="الحالة">
+          <option value="">كل الحالات</option>
+          <option value="active">منشور</option>
+          <option value="draft">مسودة</option>
+        </select>
+        <button class="btn btn-primary" id="add-btn">+ إضافة منتج</button>
+      </div>
+      <p class="count" id="p-count" aria-live="polite"></p>
+      <div class="panel table-panel">
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>#</th><th>المنتج</th><th>التصنيف</th><th>السعر</th><th>المخزون</th><th>الحالة</th><th>الإجراءات</th></tr></thead>
+            <tbody id="p-body"></tbody>
+          </table>
+        </div>
+        <p class="empty" id="p-empty" hidden>لا توجد منتجات مطابقة.</p>
+      </div>
+    </section>
+  </div>
+
+  <!-- نافذة الإضافة والتعديل -->
+  <dialog id="product-dialog">
+    <form id="product-form" novalidate>
+      <h2 id="dialog-title">إضافة منتج</h2>
+      <div class="field">
+        <label for="f-name">اسم المنتج *</label>
+        <input id="f-name" name="name" type="text">
+        <small class="err" data-for="name"></small>
+      </div>
+      <div class="row">
+        <div class="field">
+          <label for="f-category">التصنيف *</label>
+          <select id="f-category" name="category"></select>
+        </div>
+        <div class="field">
+          <label for="f-status">الحالة</label>
+          <select id="f-status" name="status">
+            <option value="active">منشور</option>
+            <option value="draft">مسودة</option>
+          </select>
+        </div>
+      </div>
+      <div class="row">
+        <div class="field">
+          <label for="f-price">السعر (₪) *</label>
+          <input id="f-price" name="price" type="number" min="0" step="0.01">
+          <small class="err" data-for="price"></small>
+        </div>
+        <div class="field">
+          <label for="f-stock">المخزون *</label>
+          <input id="f-stock" name="stock" type="number" min="0" step="1">
+          <small class="err" data-for="stock"></small>
+        </div>
+      </div>
+      <div class="dialog-actions">
+        <button type="button" class="btn btn-ghost" id="cancel-btn">إلغاء</button>
+        <button type="submit" class="btn btn-primary">حفظ</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- نافذة تأكيد الحذف -->
+  <dialog id="delete-dialog">
+    <h2>حذف المنتج</h2>
+    <p id="delete-text"></p>
+    <div class="dialog-actions">
+      <button class="btn btn-ghost" id="delete-cancel">إلغاء</button>
+      <button class="btn btn-danger" id="delete-confirm">نعم، احذف</button>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

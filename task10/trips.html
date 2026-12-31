@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الرحلات السياحية | رحلات الأفق</title>
+  <meta name="description" content="تصفّح جميع الرحلات السياحية وفلترها حسب النوع والسعر والعروض.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">تخطَّ إلى المحتوى</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo"><span class="logo-mark" aria-hidden="true">✈</span> رحلات الأفق</a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="القائمة" aria-expanded="false" aria-controls="nav">☰</button>
+      <nav class="nav" id="nav" aria-label="القائمة الرئيسية">
+        <a href="index.html">الرئيسية</a><a href="trips.html" aria-current="page">الرحلات</a><a href="trips.html?offers=1">العروض</a><a href="contact.html">تواصل معنا</a>
+        <a href="booking.html" class="btn btn-primary">احجز رحلتك</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="container">
+        <nav class="crumbs" aria-label="مسار التنقل"><a href="index.html">الرئيسية</a> / <span>الرحلات</span></nav>
+        <h1>الرحلات السياحية</h1>
+        <p>اختر الوجهة المناسبة. الأسعار بالدولار للشخص البالغ.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <form class="filters" id="filters" role="search" onsubmit="return false">
+          <label>بحث<input type="search" id="f-q" placeholder="وجهة أو اسم رحلة"></label>
+          <label>النوع<select id="f-cat"><option value="">الكل</option></select></label>
+          <label>الترتيب
+            <select id="f-sort">
+              <option value="default">الافتراضي</option>
+              <option value="low">السعر: الأقل</option>
+              <option value="high">السعر: الأعلى</option>
+              <option value="rating">الأعلى تقييماً</option>
+            </select>
+          </label>
+          <label class="check"><input type="checkbox" id="f-offers"> العروض فقط</label>
+        </form>
+        <p class="count" id="count" aria-live="polite"></p>
+        <div class="cards" id="trips-grid"></div>
+        <p class="empty" id="empty" hidden>لا توجد رحلات مطابقة. جرّب تغيير البحث أو الفلاتر.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="logo">رحلات الأفق</a>
+        <p>مكتب سياحة وسفر. نخطط رحلتك من الحجز حتى العودة.</p>
+      </div>
+      <div>
+        <h3>روابط سريعة</h3>
+        <ul><li><a href="trips.html">جميع الرحلات</a></li><li><a href="trips.html?offers=1">العروض</a></li><li><a href="booking.html">طلب حجز</a></li><li><a href="contact.html">تواصل معنا</a></li></ul>
+      </div>
+      <div>
+        <h3>تواصل</h3>
+        <p>الهاتف: <a href="tel:+970590000000" dir="ltr">+970 59 000 0000</a></p>
+        <p>السبت – الخميس: 9:00 – 17:00</p>
+        <p>info@horizon-trips.example</p>
+      </div>
+    </div>
+    <p class="copy">© 2026 رحلات الأفق. جميع الحقوق محفوظة.</p>
+  </footer>
+
+  <a class="wa-float" id="wa-float" href="#" target="_blank" rel="noopener" aria-label="تواصل عبر واتساب">واتساب</a>
+
+  <script src="js/data.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/trips.js"></script>
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مهامي | إدارة المهام</title>
+  <meta name="description" content="تطبيق ويب لإدارة المهام بلوحة Kanban، مع الأولويات والتواريخ والوضع الليلي.">
+  <script>
+    // تطبيق الثيم قبل رسم الصفحة لتفادي الوميض
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem("taskboard-theme"); } catch (e) {}
+      if (!t) t = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#board">تخطَّ إلى اللوحة</a>
+
+  <header class="topbar">
+    <div class="wrap bar">
+      <div class="brand"><span class="brand-mark" aria-hidden="true">✓</span> مهامي</div>
+      <label class="search"><span class="sr">بحث في المهام</span><input type="search" id="search" placeholder="ابحث في المهام..."></label>
+      <div class="bar-actions">
+        <div class="seg" role="group" aria-label="طريقة العرض">
+          <button type="button" id="view-board" aria-pressed="true">لوحة</button>
+          <button type="button" id="view-list" aria-pressed="false">قائمة</button>
+        </div>
+        <button type="button" class="icon-btn" id="theme-btn" aria-label="تبديل الوضع الليلي" aria-pressed="false"></button>
+        <button type="button" class="btn btn-primary" id="add-btn">+ مهمة جديدة</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap" id="main">
+    <section class="summary" aria-label="ملخص المهام">
+      <div class="stats" id="stats"></div>
+      <div class="progress-wrap">
+        <div class="progress-head"><span>نسبة الإنجاز</span><strong id="progress-text">0%</strong></div>
+        <div class="progress" role="progressbar" aria-label="نسبة الإنجاز" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="progress-bar"></i></div>
+      </div>
+    </section>
+
+    <section class="filters" aria-label="الفلاتر">
+      <label>الأولوية
+        <select id="f-priority"><option value="">الكل</option><option value="high">عالية</option><option value="medium">متوسطة</option><option value="low">منخفضة</option></select>
+      </label>
+      <label>الترتيب
+        <select id="f-sort">
+          <option value="manual">يدوي (السحب والإفلات)</option>
+          <option value="due">حسب التاريخ</option>
+          <option value="priority">حسب الأولوية</option>
+          <option value="newest">الأحدث أولاً</option>
+        </select>
+      </label>
+      <label class="check"><input type="checkbox" id="f-overdue"> المتأخرة فقط</label>
+      <div class="spacer"></div>
+      <button type="button" class="btn btn-ghost btn-sm" id="clear-done">حذف المنتهية</button>
+      <button type="button" class="btn btn-ghost btn-sm" id="reset-demo">إعادة البيانات التجريبية</button>
+    </section>
+
+    <div class="col-tabs" id="col-tabs" role="tablist" aria-label="الأعمدة"></div>
+    <section class="board" id="board" aria-label="لوحة المهام"></section>
+    <section class="list-view" id="list-view" aria-label="قائمة المهام" hidden></section>
+  </main>
+
+  <!-- نافذة إضافة/تعديل -->
+  <dialog id="task-dialog" aria-labelledby="dialog-title">
+    <form id="task-form" novalidate>
+      <h2 id="dialog-title">مهمة جديدة</h2>
+      <div class="field"><label for="f-title">عنوان المهمة *</label><input id="f-title" name="title" type="text" maxlength="80" autocomplete="off"><small class="err" data-for="title"></small></div>
+      <div class="field"><label for="f-desc">الوصف</label><textarea id="f-desc" name="desc" rows="3" maxlength="300"></textarea><small class="hint"><span id="desc-count">0</span> / 300</small><small class="err" data-for="desc"></small></div>
+      <div class="row">
+        <div class="field"><label for="f-status">الحالة</label><select id="f-status" name="status"></select></div>
+        <div class="field"><label for="f-prio">الأولوية</label><select id="f-prio" name="priority"></select></div>
+      </div>
+      <div class="field"><label for="f-due">تاريخ الاستحقاق</label><input id="f-due" name="due" type="date"><small class="err" data-for="due"></small></div>
+      <div class="dialog-actions"><button type="button" class="btn" id="cancel-btn">إلغاء</button><button type="submit" class="btn btn-primary" id="save-btn">حفظ</button></div>
+    </form>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden><span id="toast-text"></span><button type="button" id="toast-action" hidden></button></div>
+
+  <script src="js/store.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

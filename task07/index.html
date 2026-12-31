@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>خيط | متجر ملابس</title>
+  <meta name="description" content="خيط: ملابس رجالية ونسائية وللأطفال بأسعار مناسبة.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="logo">خيط</a>
+      <nav class="top-nav" aria-label="القائمة الرئيسية">
+        <a href="#products">المنتجات</a>
+        <a href="#footer">تواصل معنا</a>
+      </nav>
+      <button class="cart-btn" id="cart-open" aria-label="فتح السلة">
+        السلة <span class="cart-count" id="cart-count">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>ملابس للأيام العادية، بجودة تدوم</h1>
+          <p>قطع أساسية للرجال والنساء والأطفال. خصم يصل إلى 20% على مجموعة الشتاء.</p>
+          <a href="#products" class="btn btn-primary">تسوّق الآن</a>
+        </div>
+        <div class="hero-images" aria-hidden="true">
+          <img src="images/p05.jfif" alt="">
+          <img src="images/p02.jfif" alt="">
+          <img src="images/p13.jfif" alt="">
+        </div>
+      </div>
+    </section>
+
+    <section id="products" class="container products-section">
+      <div class="toolbar">
+        <div class="chips" id="chips" role="tablist" aria-label="تصنيفات المنتجات"></div>
+        <div class="tools">
+          <input type="search" id="search" placeholder="ابحث عن منتج" aria-label="بحث">
+          <select id="sort" aria-label="ترتيب المنتجات">
+            <option value="default">الترتيب الافتراضي</option>
+            <option value="low">السعر: من الأقل</option>
+            <option value="high">السعر: من الأعلى</option>
+          </select>
+        </div>
+      </div>
+
+      <p class="result-count" id="result-count" aria-live="polite"></p>
+      <div class="grid" id="grid"></div>
+      <p class="empty" id="empty" hidden>لا توجد منتجات مطابقة. جرّب تصنيفاً آخر أو كلمة بحث مختلفة.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="footer">
+    <div class="container footer-inner">
+      <div>
+        <span class="logo">خيط</span>
+        <p>متجر ملابس | رام الله</p>
+      </div>
+      <div>
+        <p>الهاتف: <a href="tel:+970590000000" dir="ltr">+970 59 000 0000</a></p>
+        <p>التوصيل لجميع المدن خلال 2–4 أيام</p>
+      </div>
+      <p>© 2026 جميع الحقوق محفوظة</p>
+    </div>
+  </footer>
+
+  <!-- السلة -->
+  <div class="overlay" id="overlay" hidden></div>
+  <aside class="cart" id="cart" aria-label="سلة التسوق" aria-hidden="true">
+    <div class="cart-head">
+      <h2>سلة التسوق</h2>
+      <button id="cart-close" class="icon-btn" aria-label="إغلاق السلة">✕</button>
+    </div>
+    <ul class="cart-items" id="cart-items"></ul>
+    <p class="cart-empty" id="cart-empty">السلة فارغة. أضف منتجاً من القائمة.</p>
+    <div class="cart-foot">
+      <div class="cart-total"><span>المجموع</span><strong id="cart-total">0 ₪</strong></div>
+      <button class="btn btn-primary" id="checkout">إتمام الطلب</button>
+      <p class="cart-msg" id="cart-msg" role="status" aria-live="polite"></p>
+    </div>
+  </aside>
+
+  <script src="js/products.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

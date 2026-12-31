@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الصفحة الرئيسية | منصة مسار</title>
+  <meta name="description" content="منصة دورات تدريبية في البرمجة والتصميم والأعمال والتسويق مع مدربين خبراء.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="">
+  <a class="skip" href="#main">تخطَّ إلى المحتوى</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo"><span class="logo-box" aria-hidden="true">م</span> منصة مسار</a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="القائمة" aria-expanded="false" aria-controls="nav">☰</button>
+      <nav class="nav" id="nav" aria-label="القائمة الرئيسية">
+        <div class="nav-links"><a href="index.html" aria-current="page">الرئيسية</a><a href="courses.html">الدورات</a><a href="trainers.html">المدربون</a></div>
+        <div class="auth-box" id="auth-box"></div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="kicker">دورات تطبيقية بمشاريع حقيقية</p>
+          <h1>تعلّم مهارة جديدة وابدأ مسارك المهني</h1>
+          <p class="hero-p">دورات مختصرة وواضحة في البرمجة والتصميم والأعمال والتسويق، مع مدربين يعملون في المجال. أنشئ حسابك مجاناً وسجّل في أول دورة خلال دقيقة.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-lg" href="register.html">أنشئ حسابك مجاناً</a>
+            <a class="btn btn-lg" href="courses.html">تصفّح الدورات</a>
+          </div>
+          <ul class="hero-stats">
+            <li><strong id="st-courses">9</strong><span>دورات</span></li>
+            <li><strong id="st-trainers">4</strong><span>مدربون</span></li>
+            <li><strong>+10k</strong><span>ساعة تعلّم</span></li>
+            <li><strong>4.8 ★</strong><span>متوسط التقييم</span></li>
+          </ul>
+        </div>
+        <div class="hero-panel" id="hero-panel" aria-label="دورة مميزة"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="sec-head"><h2>ابدأ من هنا</h2><a class="more" href="courses.html">كل الدورات ←</a></div>
+        <div class="rows" id="featured"></div>
+      </div>
+    </section>
+
+    <section class="section band">
+      <div class="container">
+        <div class="sec-head"><h2>تعلّم مع خبراء</h2><a class="more" href="trainers.html">كل المدربين ←</a></div>
+        <div class="trainers" id="trainers"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="sec-head"><h2>كيف تبدأ؟</h2></div>
+        <ol class="steps">
+          <li><span>1</span><h3>أنشئ حسابك</h3><p>بريد وكلمة مرور فقط، بدون بطاقة بنكية.</p></li>
+          <li><span>2</span><h3>اختر دورتك</h3><p>قارن المستوى والمدة والمنهج، وسجّل بضغطة.</p></li>
+          <li><span>3</span><h3>تابع تقدّمك</h3><p>ملفك الشخصي يعرض دوراتك ونسبة إنجازك.</p></li>
+        </ol>
+        <div class="cta-box"><h2>جاهز تبدأ؟</h2><a class="btn btn-purple btn-lg" href="register.html">أنشئ حسابك الآن</a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div><strong class="f-logo">منصة مسار</strong><p>تعلّم مهارات مطلوبة مع مدربين من أرض الواقع.</p></div>
+      <ul class="f-links"><li><a href="courses.html">الدورات</a></li><li><a href="trainers.html">المدربون</a></li><li><a href="login.html">دخول</a></li><li><a href="register.html">حساب جديد</a></li></ul>
+      <p class="f-copy">© 2026 منصة مسار</p>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

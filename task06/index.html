@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مطعم دار الياسمين | مأكولات شامية أصيلة</title>
+  <meta name="description" content="مطعم دار الياسمين: مشاوي، مقبلات، ومأكولات شامية تُحضَّر يومياً من مكونات طازجة.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== الترويسة ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="logo">دار الياسمين</a>
+      <button class="nav-toggle" aria-label="القائمة" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="nav" class="nav">
+        <a href="#home">الرئيسية</a>
+        <a href="#menu">قائمة الطعام</a>
+        <a href="#about">من نحن</a>
+        <a href="#contact">تواصل معنا</a>
+        <a href="#contact" class="btn btn-gold">احجز طاولة</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== الصفحة الرئيسية ===== -->
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="hero-note">مفتوح يومياً من 12 ظهراً حتى 11 مساءً</p>
+          <h1>طعم البيت الشامي، على طاولتك</h1>
+          <p class="hero-desc">نخبز الخبز كل صباح، ونشوي على الفحم، ونقدّم المقبلات كما كانت تُحضَّر في بيوتنا.</p>
+          <div class="hero-actions">
+            <a href="#menu" class="btn btn-gold">شاهد قائمة الطعام</a>
+            <a href="#contact" class="btn btn-ghost">احجز طاولة</a>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="plate">
+            <div class="plate-inner">
+              <span class="plate-text">مشاوي<br>على الفحم</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== لماذا نحن ===== -->
+    <section class="features">
+      <div class="container features-grid">
+        <div class="feature">
+          <h3>مكونات طازجة</h3>
+          <p>خضار ولحوم نشتريها صباح كل يوم من الموردين المحليين.</p>
+        </div>
+        <div class="feature">
+          <h3>خبز من الطابون</h3>
+          <p>خبزنا يخرج ساخناً من الفرن طوال ساعات الدوام.</p>
+        </div>
+        <div class="feature">
+          <h3>وصفات العائلة</h3>
+          <p>أطباقنا مأخوذة من وصفات توارثناها جيلاً بعد جيل.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== قائمة الطعام ===== -->
+    <section id="menu" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>قائمة الطعام</h2>
+          <p>الأسعار بالشيكل شاملة الضريبة. اختر الكمية واضغط «اطلب» ليفتح الواتساب برسالة الطلب جاهزة.</p>
+        </div>
+
+        <div class="tabs" role="tablist">
+          <button class="tab active" data-filter="all" role="tab">الكل</button>
+          <button class="tab" data-filter="starters" role="tab">المقبلات</button>
+          <button class="tab" data-filter="grills" role="tab">المشاوي</button>
+          <button class="tab" data-filter="mains" role="tab">الأطباق الرئيسية</button>
+          <button class="tab" data-filter="desserts" role="tab">الحلويات والمشروبات</button>
+        </div>
+
+        <div class="menu-grid" id="menu-grid"></div>
+      </div>
+    </section>
+
+    <!-- ===== من نحن ===== -->
+    <section id="about" class="section about">
+      <div class="container about-inner">
+        <div class="about-text">
+          <h2>من نحن</h2>
+          <p>بدأت دار الياسمين عام 2008 كمطبخ صغير تديره عائلة أبو سامر. كان الهدف أن يجد الناس طبقاً يشبه ما يُطبخ في البيت يوم الجمعة.</p>
+          <p>اليوم ما زلنا نعمل بالطريقة نفسها: نعدّ الأطباق يومياً، ونشتري من مزارع قريبة، ونقدّم الطعام بحرارته ونكهته.</p>
+        </div>
+        <ul class="about-stats">
+          <li><strong>2008</strong><span>سنة الافتتاح</span></li>
+          <li><strong>40+</strong><span>صنفاً في القائمة</span></li>
+          <li><strong>80</strong><span>مقعداً داخلياً وخارجياً</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== التواصل ===== -->
+    <section id="contact" class="section contact">
+      <div class="container">
+        <div class="section-head">
+          <h2>تواصل معنا</h2>
+          <p>احجز طاولتك أو اسأل عن طلبات المناسبات.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info">
+            <h3>العنوان</h3>
+            <p>شارع عمر المختار، مقابل الحديقة العامة</p>
+
+            <h3>الهاتف وواتساب</h3>
+            <p><a href="tel:+970590000000" dir="ltr">+970 59 000 0000</a></p>
+
+            <h3>البريد الإلكتروني</h3>
+            <p><a href="mailto:info@dar-yasmine.example">info@dar-yasmine.example</a></p>
+
+            <h3>ساعات العمل</h3>
+            <table class="hours">
+              <tr><td>السبت – الخميس</td><td>12:00 – 23:00</td></tr>
+              <tr><td>الجمعة</td><td>14:00 – 23:30</td></tr>
+            </table>
+          </div>
+
+          <form class="contact-form" id="booking-form" novalidate>
+            <label>الاسم
+              <input type="text" name="name" required autocomplete="name">
+            </label>
+            <label>رقم الهاتف
+              <input type="tel" name="phone" required autocomplete="tel" dir="ltr">
+            </label>
+            <div class="form-row">
+              <label>التاريخ
+                <input type="date" name="date" required>
+              </label>
+              <label>عدد الأشخاص
+                <input type="number" name="guests" min="1" max="20" value="2" required>
+              </label>
+            </div>
+            <label>ملاحظات
+              <textarea name="notes" rows="3"></textarea>
+            </label>
+            <button type="submit" class="btn btn-gold">أرسل طلب الحجز</button>
+            <p class="form-msg" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span class="logo">دار الياسمين</span>
+      <p>© 2026 جميع الحقوق محفوظة</p>
+    </div>
+  </footer>
+
+  <script src="js/menu.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

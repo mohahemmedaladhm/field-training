@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الصفحة الرئيسية | معرض الفارس للسيارات</title>
+  <meta name="description" content="معرض سيارات مستعملة ونظيفة: تويوتا، هيونداي، كيا، مرسيدس، BMW وغيرها بأسعار واضحة.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">تخطَّ إلى المحتوى</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo"><svg viewBox="0 0 32 32" aria-hidden="true" width="34" height="34"><rect width="32" height="32" rx="8" fill="#d7263d"/><path d="M6 19.5l1.6-5.2A2.5 2.5 0 0 1 10 12.5h12a2.5 2.5 0 0 1 2.4 1.8L26 19.5v3a1 1 0 0 1-1 1h-1.5a2 2 0 0 1-4 0h-6a2 2 0 0 1-4 0H7a1 1 0 0 1-1-1z" fill="#fff"/><circle cx="10.5" cy="23" r="1.6" fill="#d7263d"/><circle cx="21.5" cy="23" r="1.6" fill="#d7263d"/></svg> معرض الفارس للسيارات</a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="القائمة" aria-expanded="false" aria-controls="nav">☰</button>
+      <nav class="nav" id="nav" aria-label="القائمة الرئيسية">
+        <a href="index.html" aria-current="page">الرئيسية</a><a href="cars.html">السيارات</a><a href="index.html#contact">تواصل معنا</a>
+        <a href="#" class="btn btn-wa btn-sm" id="nav-wa" target="_blank" rel="noopener">واتساب</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <img class="hero-bg" src="images/bmw-3-series-2021.jpg" alt="">
+      <div class="container hero-inner">
+        <h1>سيارتك القادمة بانتظارك</h1>
+        <p>سيارات مفحوصة ونظيفة بأسعار واضحة. اختر، تواصل معنا عبر واتساب، وجرّبها بنفسك.</p>
+        <form class="quick" action="cars.html" method="get" role="search">
+          <label>الماركة<select name="brand" id="q-brand"><option value="">كل الماركات</option></select></label>
+          <label>السعر حتى<select name="maxprice" id="q-price"><option value="">أي سعر</option></select></label>
+          <label>السنة من<select name="year" id="q-year"><option value="">أي سنة</option></select></label>
+          <button class="btn btn-primary" type="submit">ابحث</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="stats">
+      <div class="container stats-grid">
+        <div><strong id="stat-cars">12</strong><span>سيارة متوفرة الآن</span></div>
+        <div><strong id="stat-brands">9</strong><span>ماركات عالمية</span></div>
+        <div><strong>100%</strong><span>فحص قبل البيع</span></div>
+        <div><strong>15 سنة</strong><span>في السوق</span></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head"><h2>سيارات مميزة</h2><a href="cars.html" class="more">عرض كل السيارات ←</a></div>
+        <div class="cards" id="featured"></div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head"><h2>تصفّح حسب الماركة</h2></div>
+        <div class="brands" id="brands"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head"><h2>لماذا معرض الفارس؟</h2></div>
+        <div class="features">
+          <div class="feature"><h3>فحص شامل</h3><p>كل سيارة تمر على فحص ميكانيكي وكهربائي قبل عرضها.</p></div>
+          <div class="feature"><h3>أسعار واضحة</h3><p>السعر المكتوب هو السعر الحقيقي، بدون مفاجآت.</p></div>
+          <div class="feature"><h3>تجربة قيادة</h3><p>تأتي وتجرّب السيارة قبل أي قرار.</p></div>
+          <div class="feature"><h3>رد سريع</h3><p>نجيبك على واتساب خلال دقائق في ساعات الدوام.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="contact">
+      <div class="container contact-grid">
+        <div>
+          <h2>زورنا أو تواصل معنا</h2>
+          <p class="muted">عندك سؤال عن سيارة أو بدك تحجز موعد تجربة؟ راسلنا مباشرة.</p>
+          <div class="info-list">
+            <div><h3>العنوان</h3><p>الشارع الرئيسي، مقابل محطة الوقود المركزية</p></div>
+            <div><h3>ساعات العمل</h3><p>السبت – الخميس: 9:00 – 19:00<br>الجمعة: بموعد مسبق</p></div>
+            <div><h3>الهاتف</h3><p><a href="tel:+970590000000" dir="ltr">+970 59 000 0000</a></p></div>
+          </div>
+        </div>
+        <div class="cta-card">
+          <h3>تواصل مباشر عبر واتساب</h3>
+          <p>اضغط الزر وسنرد عليك بأقرب وقت.</p>
+          <a class="btn btn-wa btn-lg btn-block" id="contact-wa" href="#" target="_blank" rel="noopener">ابدأ المحادثة</a>
+          <a class="btn btn-outline btn-block" href="tel:+970590000000">اتصل بنا</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><a href="index.html" class="logo">معرض الفارس للسيارات</a><p>سيارات مفحوصة بأسعار واضحة، وتجربة شراء بدون ضغط.</p></div>
+      <div><h3>روابط</h3><ul><li><a href="index.html">الرئيسية</a></li><li><a href="cars.html">كل السيارات</a></li><li><a href="index.html#contact">تواصل معنا</a></li></ul></div>
+      <div><h3>تواصل</h3><p>الهاتف: <a href="tel:+970590000000" dir="ltr">+970 59 000 0000</a></p><p>السبت – الخميس: 9:00 – 19:00</p><p>الجمعة: بموعد مسبق</p></div>
+    </div>
+    <p class="copy">© 2026 معرض الفارس للسيارات. جميع الحقوق محفوظة.</p>
+  </footer>
+
+  <a class="wa-float" id="wa-float" href="#" target="_blank" rel="noopener" aria-label="تواصل عبر واتساب">واتساب</a>
+
+  <script src="js/data.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

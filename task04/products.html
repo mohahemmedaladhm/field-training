@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>المنتجات | نبع</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="promo">توصيل مجاني للطلبات فوق 100 ₪</div>
+<header class="w">
+  <a class="logo" href="index.html">نبع</a>
+  <input type="search" aria-label="ابحث عن منتج" placeholder="ابحث عن نوع المياه أو الحجم">
+  <a class="btn o" href="#">حسابي</a>
+  <a class="btn" href="#">السلة (<span id="cartCount">0</span>)</a>
+</header>
+<nav class="w">
+  <a href="products.html">كل المنتجات</a>
+  <a href="products.html?cat=small">عبوات صغيرة</a>
+  <a href="products.html?cat=family">عبوات عائلية</a>
+  <a href="products.html?cat=gallons">جالونات</a>
+  <a href="products.html?cat=subscription">اشتراك التوصيل</a>
+</nav>
+
+<main class="w">
+  <h1 id="catTitle" style="margin:28px 0 14px;font-size:32px">كل المنتجات</h1>
+  <div class="chips">
+    <a class="chip" data-cat="all" href="products.html?cat=all">الكل</a>
+    <a class="chip" data-cat="small" href="products.html?cat=small">عبوات صغيرة</a>
+    <a class="chip" data-cat="family" href="products.html?cat=family">عبوات عائلية</a>
+    <a class="chip" data-cat="gallons" href="products.html?cat=gallons">جالونات</a>
+    <a class="chip" data-cat="subscription" href="products.html?cat=subscription">اشتراك التوصيل</a>
+  </div>
+  <div class="grid" id="list">
+    <div class="card product" data-cat="small">
+      <a href="product.html"><div class="pic"><img src="images/bottle5.jfif" alt="مياه معدنية 330 مل"></div></a>
+      <h3><a href="product.html">مياه معدنية 330 مل</a></h3>
+      <p class="mut">كرتونة · 24 عبوة</p>
+      <div class="row"><strong>8 ₪</strong><button class="btn add-btn">أضف للسلة</button></div>
+    </div>
+    <div class="card product" data-cat="small">
+      <a href="product.html"><div class="pic"><img src="images/bottle2.jfif" alt="مياه معدنية 500 مل"></div></a>
+      <h3><a href="product.html">مياه معدنية 500 مل</a></h3>
+      <p class="mut">كرتونة · 12 عبوة</p>
+      <div class="row"><strong>10 ₪</strong><button class="btn add-btn">أضف للسلة</button></div>
+    </div>
+    <div class="card product" data-cat="family">
+      <a href="product.html"><div class="pic"><img src="images/bottle3.jfif" alt="مياه معدنية 1.5 لتر"></div></a>
+      <h3><a href="product.html">مياه معدنية 1.5 لتر</a></h3>
+      <p class="mut">كرتونة · 6 عبوات</p>
+      <div class="row"><strong>15 ₪</strong><button class="btn add-btn">أضف للسلة</button></div>
+    </div>
+    <div class="card product" data-cat="family">
+      <a href="product.html"><div class="pic"><img src="images/bottle6.jfif" alt="مياه معدنية 2 لتر"></div></a>
+      <h3><a href="product.html">مياه معدنية 2 لتر</a></h3>
+      <p class="mut">كرتونة · 6 عبوات</p>
+      <div class="row"><strong>18 ₪</strong><button class="btn add-btn">أضف للسلة</button></div>
+    </div>
+    <div class="card product" data-cat="gallons">
+      <a href="product.html"><div class="pic"><img src="images/bottle4.jfif" alt="جالون 19 لتر"></div></a>
+      <h3><a href="product.html">جالون 19 لتر</a></h3>
+      <p class="mut">للمكتب والبرادات</p>
+      <div class="row"><strong>16 ₪</strong><button class="btn add-btn">أضف للسلة</button></div>
+    </div>
+    <div class="card product" data-cat="subscription">
+      <a href="product.html"><div class="pic"><img src="images/bottle2.jfif" alt="اشتراك شهري: 4 كراتين 500 مل"></div></a>
+      <h3><a href="product.html">اشتراك شهري: 4 كراتين 500 مل</a></h3>
+      <p class="mut">توصيل كل شهر، أوقفه بأي وقت</p>
+      <div class="row"><strong>36 ₪</strong><button class="btn add-btn">أضف للسلة</button></div>
+    </div>
+  </div>
+  <p id="empty" class="mut" hidden>ما في منتجات بهالقسم حالياً.</p>
+</main>
+
+<footer>
+  <div class="w"><strong style="font-size:22px">نبع</strong><span>[رقم الهاتف] · [البريد الإلكتروني] · [العنوان]</span></div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
